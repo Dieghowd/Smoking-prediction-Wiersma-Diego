@@ -1,0 +1,4 @@
+Modelo,F1 Train,F1 Validación,Accuracy Validación,Precision Validación,Recall Validación
+Random Forest,1.0,0.7191,0.7897,0.7046,0.7344
+Regresión logística,0.6656,0.6651,0.7451,0.6416,0.6905
+Árbol de decisión,1.0,0.6255,0.7253,0.6252,0.6258

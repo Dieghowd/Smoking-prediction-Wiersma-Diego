@@ -1,0 +1,23 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
+
+# Archivos de macOS
+.DS_Store
+
+# Configuraciones de editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp

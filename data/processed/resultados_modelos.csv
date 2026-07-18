@@ -1,0 +1,7 @@
+modelo,conjunto,accuracy,precision,recall,f1
+Regresión logística,Train,0.7458,0.6425,0.6914,0.666
+Regresión logística,Test,0.7428,0.6364,0.6961,0.6649
+Árbol de decisión,Train,1.0,1.0,1.0,1.0
+Árbol de decisión,Test,0.7486,0.6562,0.6601,0.6581
+Random Forest,Train,1.0,1.0,1.0,1.0
+Random Forest,Test,0.8016,0.7204,0.7499,0.7348
